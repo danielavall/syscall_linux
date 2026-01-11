@@ -1,0 +1,14 @@
+*.o
+*.a
+*.bin
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+modules.builtin
+vmlinux
+vmlinuz
+initrd*
+System.map
+bzImage
